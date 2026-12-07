@@ -1,6 +1,6 @@
 // This file is generated from Data/RangeMessage.xml by ISBNRegistrationGroupsUpdater. Do not edit it.
 // International ISBN Agency
-// Mon, 30 Nov 2026 16:53:41 UTC
+// Mon, 7 Dec 2026 16:58:19 UTC
 
 extension RangeTable {
     static let agencies: [String] = [
@@ -2099,7 +2099,7 @@ extension RangeTable {
         // 978-99997 Srpska, Republic of
         (978_999_970_000, 978_999_970_999, 5, 1, 131),
         (978_999_974_000, 978_999_976_199, 5, 2, 131),
-        (978_999_979_200, 978_999_979_999, 5, 3, 131),
+        (978_999_979_000, 978_999_979_999, 5, 3, 131),
         // 978-99998 Namibia
         (978_999_988_000, 978_999_988_999, 5, 2, 119),
         // 979-10 France
