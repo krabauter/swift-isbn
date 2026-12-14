@@ -17,8 +17,8 @@
 ]>
 <ISBNRangeMessage>
   <MessageSource>International ISBN Agency</MessageSource>
-  <MessageSerialNumber>a8cbccf4-8760-4f95-9614-6c22ca4656ba</MessageSerialNumber>
-  <MessageDate>Mon, 7 Dec 2026 16:58:19 UTC</MessageDate>
+  <MessageSerialNumber>68a09164-189e-4848-a776-1060dfd7d0e4</MessageSerialNumber>
+  <MessageDate>Mon, 14 Dec 2026 22:35:10 UTC</MessageDate>
   <EAN.UCCPrefixes>
     <EAN.UCC>
       <Prefix>978</Prefix>
@@ -1941,15 +1941,15 @@
           <Length>0</Length>
         </Rule>
         <Rule>
-          <Range>5000000-5399999</Range>
+          <Range>5000000-5499999</Range>
           <Length>2</Length>
         </Rule>
         <Rule>
-          <Range>5400000-9799999</Range>
+          <Range>5500000-9699999</Range>
           <Length>0</Length>
         </Rule>
         <Rule>
-          <Range>9800000-9999999</Range>
+          <Range>9700000-9999999</Range>
           <Length>3</Length>
         </Rule>
       </Rules>
@@ -6535,19 +6535,19 @@
       <Agency>Algeria</Agency>
       <Rules>
         <Rule>
-          <Range>0000000-1999999</Range>
+          <Range>0000000-2499999</Range>
           <Length>2</Length>
         </Rule>
         <Rule>
-          <Range>2000000-4999999</Range>
+          <Range>2500000-4999999</Range>
           <Length>0</Length>
         </Rule>
         <Rule>
-          <Range>5000000-7499999</Range>
+          <Range>5000000-8249999</Range>
           <Length>3</Length>
         </Rule>
         <Rule>
-          <Range>7500000-9299999</Range>
+          <Range>8250000-9299999</Range>
           <Length>0</Length>
         </Rule>
         <Rule>
@@ -9303,8 +9303,12 @@
           <Length>3</Length>
         </Rule>
         <Rule>
-          <Range>0350000-1399999</Range>
+          <Range>0350000-1199999</Range>
           <Length>0</Length>
+        </Rule>
+        <Rule>
+          <Range>1200000-1399999</Range>
+          <Length>4</Length>
         </Rule>
         <Rule>
           <Range>1400000-1599999</Range>
@@ -9351,8 +9355,12 @@
           <Length>5</Length>
         </Rule>
         <Rule>
-          <Range>9100000-9449999</Range>
+          <Range>9100000-9399999</Range>
           <Length>0</Length>
+        </Rule>
+        <Rule>
+          <Range>9400000-9449999</Range>
+          <Length>5</Length>
         </Rule>
         <Rule>
           <Range>9450000-9499999</Range>
@@ -9363,8 +9371,12 @@
           <Length>6</Length>
         </Rule>
         <Rule>
-          <Range>9700000-9819999</Range>
+          <Range>9700000-9789999</Range>
           <Length>0</Length>
+        </Rule>
+        <Rule>
+          <Range>9790000-9819999</Range>
+          <Length>7</Length>
         </Rule>
         <Rule>
           <Range>9820000-9849999</Range>
